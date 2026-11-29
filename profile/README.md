@@ -3,7 +3,7 @@
 **British Sovereign Technology Holding** • Incorporated in England & Wales (`Company No. 16933309` • `D-U-N-S® 234445938` • `UK ICO Reg. ZC151355` • Ranked **#2 UK GovTech** on F6S)  
 **Global Headquarters:** Office 16275, 182-184 High Street North, East Ham, London E6 2JA, United Kingdom
 
-![Corporate Sovereign Engineering Activity](https://raw.githubusercontent.com/UHG-Tech-Corporation/.github/main/profile/corporate-heatmap.svg?v=1795916490)
+![Corporate Sovereign Engineering Activity](https://raw.githubusercontent.com/UHG-Tech-Corporation/.github/main/profile/corporate-heatmap.svg?v=1795944477)
 
 > 🔐 **Zero-Trust Sovereign Forge Policy:** 100% of our proprietary production & R&D source code resides on our air-gapped **0X Forge**. Every internal commit across our divisions appends a tamper-evident `HMAC-SHA256` Merkle proof in [`0X-PUBLIC-AUDIT-PROOF`](https://github.com/UHG-Tech-Corporation/0X-PUBLIC-AUDIT-PROOF) (`0%` source code exposed).
 
